@@ -1,0 +1,4 @@
+spring:
+  security: { oauth2: { resourceserver: { jwt: {} } } }
+  kafka: { admin: { fail-fast: false, auto-create: false } }
+app: { jwt: { secret: change_me_change_me_change_me_32b } }

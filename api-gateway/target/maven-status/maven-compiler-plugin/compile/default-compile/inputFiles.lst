@@ -1,0 +1,9 @@
+/home/user/Área de trabalho/magnum-fipe-full-tests/magnum-fipe-full/api-gateway/src/main/java/com/magnum/fipe/gateway/ApiGatewayApplication.java
+/home/user/Área de trabalho/magnum-fipe-full-tests/magnum-fipe-full/api-gateway/src/main/java/com/magnum/fipe/gateway/adapters/in/web/FipeController.java
+/home/user/Área de trabalho/magnum-fipe-full-tests/magnum-fipe-full/api-gateway/src/main/java/com/magnum/fipe/gateway/security/SecurityConfig.java
+/home/user/Área de trabalho/magnum-fipe-full-tests/magnum-fipe-full/api-gateway/src/main/java/com/magnum/fipe/gateway/security/JwtLocalConfig.java
+/home/user/Área de trabalho/magnum-fipe-full-tests/magnum-fipe-full/api-gateway/src/main/java/com/magnum/fipe/gateway/security/SecurityConfigDev.java
+/home/user/Área de trabalho/magnum-fipe-full-tests/magnum-fipe-full/api-gateway/src/main/java/com/magnum/fipe/gateway/adapters/out/kafka/MarcaProducer.java
+/home/user/Área de trabalho/magnum-fipe-full-tests/magnum-fipe-full/api-gateway/src/main/java/com/magnum/fipe/gateway/adapters/out/persistence/VeiculoModeloEntity.java
+/home/user/Área de trabalho/magnum-fipe-full-tests/magnum-fipe-full/api-gateway/src/main/java/com/magnum/fipe/gateway/config/OpenApiConfig.java
+/home/user/Área de trabalho/magnum-fipe-full-tests/magnum-fipe-full/api-gateway/src/main/java/com/magnum/fipe/gateway/adapters/out/persistence/VeiculoModeloRepository.java

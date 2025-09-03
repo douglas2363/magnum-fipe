@@ -1,0 +1,4 @@
+spring:
+  kafka:
+    admin: { fail-fast: false, auto-create: false }
+  cache: { type: simple }
