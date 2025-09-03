@@ -54,7 +54,7 @@ psql -h localhost -p 5433 -U fipe -d fipe
 
 ## 📡 Kafka (Docker puros — KRaft, sem ZooKeeper)
 
-Usamos a imagem **bitnami/kafka:3.7** com KRaft. Os comandos abaixo são os mesmos alvos do Makefile.
+Usei a imagem **bitnami/kafka:3.7** com KRaft. Os comandos abaixo são os mesmos alvos do Makefile.
 
 ### Rede para isolar serviços
 ```bash
